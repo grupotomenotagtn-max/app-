@@ -1,0 +1,6 @@
+{
+  "name": "Rumo - Finanças para MEI",
+  "description": "Calculadora e gestão de caixa inteligente para microempreendedores. Separe o caixa físico do negócio e do bolso pessoal, com interpretação por Inteligência Artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
